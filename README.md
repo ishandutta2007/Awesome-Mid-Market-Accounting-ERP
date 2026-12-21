@@ -1,6 +1,14 @@
-# Awesome-Mid-Market-Accounting-ERP
+![Awesome Mid-Market Accounting & ERP](assets/banner.svg)
 
-## Top Mid-Market Accounting & ERP Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 💼 Awesome-Mid-Market-Accounting-ERP
+
+## 🚀 Top Mid-Market Accounting & ERP Ecosystem
 
 
 
@@ -28,113 +36,68 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **mid-market ERP & accounting software** sector is estimated at **$26B–$29B** in 2025–2026 (within a broader $77B–$106B ERP market), growing at roughly **10.9% CAGR**. The market exhibits **medium concentration (a moderately fragmented oligopoly)**: a few cloud leaders—such as **Oracle NetSuite**, **Microsoft Dynamics 365 Business Central**, **Sage Intacct**, and **Acumatica**—capture a large share of horizontal mid-market spend, while a fragmented long tail of vertical-specific ERPs, regional compliance tools, and open-source platforms serves specialized industries.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Dynamics 365 Business Central](https://www.microsoft.com/en-us/dynamics-365/products/business-central)** | Full ERP inside the Microsoft ecosystem—native Outlook, Teams, Excel, Power BI, and Power Automate integration. | **$80/user/month** (Essentials, billed annually); Team Members **$8/user/month**; Premium **$110/user/month**. | **30-day free trial** (with or without sample/production data; no permanent free tier). | **~$3.35T** market cap / **$331.8B** FY26 revenue (Microsoft) |
+| **[Oracle NetSuite](https://www.netsuite.com/)** | Mid-market cloud ERP—financials, inventory, order management, CRM, and ecommerce in one database. | **~$999/month** base platform fee + **$99–$199/user/month** (full users). | **14-day guided free trial** or interactive demo via partners/sales (no permanent free tier). | **~$340B–$378B** market cap / **$67.36B** FY26 revenue (Oracle) |
+| **[Intuit QuickBooks Advanced](https://quickbooks.intuit.com/)** | Top-tier QuickBooks Online—supports up to 25 users, automated workflows, batch invoicing, and dedicated support. | **$340/month** (list price; promotional discounts often available). | **30-day free trial** (full access; cannot be combined with introductory discount; no permanent free tier). | **~$73.2B** market cap / **$21.44B** FY26 revenue (Intuit) |
+| **[Sage Intacct](https://www.sage.com/en-us/sage-intacct/)** | Finance-first cloud accounting—multi-dimensional GL, multi-entity consolidation, revenue recognition, and subscription billing. | **~$9,000–$12,000/year** (baseline annual subscription for core financials). | **30-day guided trial** or sandbox via certified partners (no public self-serve or permanent free tier). | **~£10.5B (~$13.5B)** market cap / **£2.78B** FY26 revenue (Sage Group) |
+| **[Xero](https://www.xero.com/)** | Cloud accounting for SMBs with unlimited users, automated bank feeds, and recurring invoicing. | **$25–$32/month** (Early/Starter plan, varies by region). | **30-day free trial** (full feature access, no credit card required; no permanent free tier). | **~$9B–$13.5B** market cap / **$1.58B–$1.6B** (NZ$2.75B) FY26 revenue |
+| **[Acumatica](https://www.acumatica.com/)** | True multi-tenant cloud ERP with unlimited users and resource-based consumption pricing. | **~$6,400–$7,000/year** (entry Essentials tier); mid-market typically **$25,000+/year**. | **14-day customized trial** via certified partners/resellers (no public self-serve or permanent free tier). | **~$2B** acquisition valuation (2025) / **$100M–$1B** est. revenue |
+| **[FreshBooks](https://www.freshbooks.com/)** | Invoicing-focused cloud accounting for consultancies and small teams. | **$23/month** (Lite plan, up to 5 billable clients). | **30-day free trial** (no credit card required; no permanent free tier). | **~$1.1B** valuation / **~$78M** est. revenue |
+| **[Certinia](https://www.certinia.com/)** | Professional Services Cloud on Salesforce—PSA, project accounting, and revenue recognition. | **~$175/user/month** (base entry components; requires Salesforce). | **Guided 1-on-1 live demo only** (no free trial or permanent free tier). | **~$1B** valuation / **~$190M–$200M** est. revenue |
+| **[Multiview ERP](https://www.multiviewerp.com/)** | Financial management and ERP for mid-market—GL, AP/AR, budgeting, and reporting. | **~$10,000+/year** (custom-quoted per-named-user + one-time implementation fee). | **Tailored live demo only** (no free trial or permanent free tier). | **~$10M–$50M** est. revenue (private) |
+| **[Gravity Software](https://www.gravitysoftware.com/)** | Mid-market accounting built on Microsoft Power Platform with multi-entity consolidation. | **~$4,500/year** (~$375/month) for 1st user; **~$3,300/year** per additional user. | **On-demand video walkthroughs & 1-on-1 live demo only** (no free trial or permanent free tier). | **~$4.2M** est. ARR (private) |
 
 
-## SaaS/Hosted Platforms
 
+## 🛠️ Open-Source GitHub Projects
 
+- **[Odoo Community](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  **Broad modular SMB suite**—LGPLv3 Community edition covering CRM, accounting, inventory, manufacturing, purchasing, POS, projects, HR, and ecommerce. **Pricing**: Community is free to self-host; Enterprise at **$24.90/user/month** (Standard, annual) or **$49/user/month** (Custom). **Critical licensing boundary**: verify every required feature exists in Community before committing, as Enterprise/paid apps may be required. **Best for**: teams wanting ecosystem breadth, familiar business apps, and partner availability.
 
-- **[Sage Intacct](https://www.sage.com/en-us/sage-intacct/)**  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  **The strongest all-round open-source ERP**—GPLv3, covering accounting, inventory, purchasing, manufacturing, projects, CRM, assets, and HR in one data model. **Cost**: zero license cost when self-hosted; Frappe Cloud managed hosting from **~$25–$50/month** with no user limits or per-module fees. **Best for**: technical teams and cost-conscious SMBs willing to trade polish for control and zero license cost.
 
-  **Finance-first cloud accounting**—multi-dimensional GL, multi-entity consolidation, revenue recognition, and subscription billing. **Pricing**: quote-based through partners; core financials from **~$9,000/year minimum**, typically **$20,000+**, plus paid add-on modules. **Strength**: purpose-built dimensions model—a single transaction carries location, department, project, customer, and item without exploding the chart of accounts. **Limitation**: no native inventory; not a full ERP for physical goods. **Best for**: finance-led services, SaaS, and nonprofits running multiple entities.
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  **Online accounting software**—double-entry bookkeeping, invoicing, bills, expense tracking, bank reconciliation, and reporting. **Best for**: small businesses wanting a focused open-source accounting alternative to QuickBooks or Xero.
 
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+  **Open-source invoicing & expense tracking**—built with Laravel & VueJS for freelancers and SMBs to manage invoices, estimates, payments, and expenses. **Best for**: teams needing a clean, self-hosted invoicing and billing hub.
 
+- **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+  **Simple, lightweight ERP/CRM for very small organizations**—PHP-based, focused on simplicity for associations, startups, freelancers, and small businesses. **Best for**: organizations with basic needs where Odoo's structure feels like overkill.
 
-- **[Oracle NetSuite](https://www.netsuite.com/)**  
+- **[BigCapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+  **Independent financial accounting with intelligent reporting**—TypeScript, positioned as a self-hosted alternative to QuickBooks, Xero, and Wave with double-entry bookkeeping, invoicing, bills, banking, and inventory. **Best for**: developers wanting a modern TypeScript-based accounting foundation with API-first design.
 
-  **The mid-market cloud ERP default**—financials, inventory, order management, CRM, and ecommerce in one database. **Pricing**: base platform fee from **~$999/month** plus **$99–$199 per user/month**; manufacturing/WMS modules billed separately. Mid-market deployments commonly run **$406,000–$740,000 over three years** once implementation is counted. **Strength**: multi-entity consolidation, multi-currency, and strong financials. **Caution**: sticky contracts, renewal price hikes, and overkill for a 15-person shop. **Best for**: scaling companies ($10M–$1B revenue) with real complexity, multiple subsidiaries, or international operations.
+- **[metasfresh](https://github.com/metasfresh/metasfresh)** [![GitHub stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers)  
+  **Open-source ERP for SMBs**—Java-based ERP focusing on manufacturing, logistics, purchasing, sales, and accounting with weekly releases. **Best for**: mid-market distribution and manufacturing teams wanting an active GPLv2 ERP.
 
+- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+  **OSGi-based enterprise ERP, CRM & SCM**—evolved from Compiere/ADempiere with modular plugin architecture, multi-organization, and multi-currency support. **Best for**: Java/OSGi teams needing deep enterprise customization.
 
+- **[LedgerSMB](https://github.com/LedgerSMB/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/LedgerSMB/LedgerSMB?style=social&color=white)](https://github.com/LedgerSMB/LedgerSMB/stargazers)  
+  **Double-entry accounting & ERP**—PostgreSQL-backed financial accounting, general ledger, AR/AP, and inventory with strong database-level integrity. **Best for**: organizations prioritizing strict SQL-level auditability and accounting controls.
 
-- **[Microsoft Dynamics 365 Business Central](https://www.microsoft.com/en-us/dynamics-365/products/business-central)**  
-
-  **Full ERP inside the Microsoft ecosystem**—native Outlook, Teams, Excel, Power BI, and Power Automate integration. **Pricing**: Essentials **$80/user/month**, Premium **$110/user/month**, Team Members **$8/user/month** (paid annually). Implementation typically **$60,000–$120,000** for a pure-finance deployment. **Strength**: Microsoft 365 shops (50–500 staff) wanting published per-user pricing and native Office integration. **Limitation**: native reporting is competent but shallower than Sage Intacct; Power BI adds licensing and skill-set cost. **Best for**: organizations living in Outlook, Teams, and Excel.
-
-
-
-- **[Acumatica](https://www.acumatica.com/)**  
-
-  **Resource-based pricing with no per-user fees**—unlimited users included, priced by consumption. **Pricing**: from **~$15,000/year**; commonly **20–40% below NetSuite at higher user counts**. **Strength**: true multi-tenant cloud architecture; unlimited related companies with automatic due-to/due-from entries and consolidated statements. **Limitation**: consumption pricing is harder to forecast than seats; custom quoting means no published list price. **Best for**: operations with a few power users and a long tail of occasional-access users.
-
-
-
-- **[Intuit QuickBooks Advanced](https://quickbooks.intuit.com/)**  
-
-  **Top-tier QuickBooks Online**—supports up to 25 users, automated workflows, batch invoicing, and dedicated support. **Best for**: businesses already on QuickBooks wanting more users and workflow automation without moving to a new ERP.
-
-
-
-- **[Xero](https://www.xero.com/)**  
-
-  **Cloud accounting for SMBs**—unlimited users on every plan. **Pricing**: Early **$27/month**, Growing **$59/month**, Established **$97/month** (US, Nov 2026). **Strength**: automation-rated highest among popular tools—automated bank feeds, recurring invoicing, and integrations. **Limitation**: time tracking requires an add-on app. **Best for**: firms where multiple people need access without per-seat fees.
-
-
-
-- **[FreshBooks](https://www.freshbooks.com/)**  
-
-  **Best invoicing experience in its bracket**—clients find invoices clearer and chasing payment easier. **Critical limitation**: **metered by billable clients**—Lite **$23/month for 5 clients**, Plus **$43 for 50**, Premium **$70 for unlimited**; each extra user **$11/month**. No inventory at any tier. **Best for**: consultancies with a short client list billing the same retainer clients often.
-
-
-
-- **[Gravity Software](https://www.gravitysoftware.com/)**  
-
-  **Mid-market accounting built on Microsoft Power Platform**—multi-entity consolidation, dimensional accounting, and Power BI integration. **Best for**: Microsoft-centric organizations wanting multi-entity accounting with Power Platform extensibility.
-
-
-
-- **[Certinia](https://www.certinia.com/)**  
-
-  **Professional Services Cloud on Salesforce**—project delivery, resource allocation, time/expense, revenue recognition, and financial performance. **Best for**: organizations already on Salesforce wanting PSA and project accounting integrated with CRM.
-
-
-
-- **[Multiview ERP](https://www.multiviewerp.com/)**  
-
-  **Financial management and ERP for mid-market**—general ledger, accounts payable/receivable, budgeting, and reporting. **Best for**: organizations wanting a dedicated mid-market financial ERP.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[ERPNext](https://github.com/frappe/erpnext)**  
-
-  **The strongest all-round open-source ERP**—GPLv3, **41,662 GitHub stars**, 13,647 forks . Covering accounting, inventory, purchasing, manufacturing, projects, CRM, assets, and HR in one data model . **Cost**: **zero license cost when self-hosted**; Frappe Cloud managed hosting from **~$25–$50/month** with no user limits or per-module fees . **Financial controls**: posted entries cannot be rewritten (cancellation adds a reversing entry); closed periods can be locked; revenue can be spread over earned periods . **Implementation**: third-party estimates run from **~$10,000 for basic setup to $100,000+ for complex multi-company work** . **Critical caveat**: **no audit certification of its own**—you must add separation of duties, change logs, secure hosting with tested backups, and audit evidence . **Usability**: scored **6.96** on the Winter 2025 Mid-Market Usability Index—lower than Acumatica (8.88), Odoo (8.18), and NetSuite (8.13) . **Best for**: technical teams and cost-conscious SMBs willing to trade polish for control and zero license cost.
-
-
-
-- **[Odoo Community](https://github.com/odoo/odoo)**  
-
-  **Broad modular SMB suite**—LGPLv3 Community edition covering CRM, accounting, inventory, manufacturing, purchasing, POS, projects, HR, and ecommerce. **54,478 GitHub stars**, 33,776 forks . **Pricing**: **Community is free to self-host**; Enterprise at **$24.90/user/month** (Standard, annual) or **$49/user/month** (Custom) . **Critical licensing boundary**: **Enterprise and paid apps matter**—do not select "Odoo" by name alone; list every required feature and mark whether it exists in Community, requires Enterprise, needs a paid app, or must be custom-built . Advertised price rises **~25% after 12 months**; external API requires Custom plan at roughly double . **Usability**: scored **8.18** on the Winter 2025 Mid-Market Usability Index . **Best for**: teams wanting ecosystem breadth, familiar business apps, and partner availability—accepting that not every capability remains open source.
-
-
-
-- **[Akaunting](https://github.com/akaunting/akaunting)**  
-
-  **Online accounting software**—**10,126 GitHub stars**, 2,984 forks . **Features**: double-entry bookkeeping, invoicing, bills, expense tracking, bank reconciliation, and reporting. **Best for**: small businesses wanting a focused open-source accounting alternative to QuickBooks or Xero.
-
-
-
-- **[BigCapital](https://github.com/bigcapitalhq/bigcapital)**  
-
-  **Independent financial accounting with intelligent reporting**—**3,643 GitHub stars**, 437 forks, TypeScript . Positioned as a self-hosted alternative to **QuickBooks, Xero, and Wave** . **Features**: double-entry bookkeeping, invoicing, bills, banking, expenses, inventory, and financial reports. **Readiness**: recent commits, multiple maintainers, and documented APIs/SDKs/CLI . **Best for**: developers wanting a modern TypeScript-based accounting foundation with API-first design.
-
-
-
-- **[Dolibarr](https://github.com/Dolibarr/dolibarr)**  
-
-  **Simple, lightweight ERP/CRM for very small organizations**—**7,699 GitHub stars**, 3,553 forks, PHP . French roots, focused on simplicity—good fit for associations, startups, freelancers, and small businesses . **Best for**: organizations with basic needs where Odoo's structure feels like overkill.
+- **[Tryton](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+  **Three-tier high-level general-purpose application platform**—Python/PostgreSQL modular ERP covering financial accounting, sales, purchasing, and inventory. **Best for**: Python teams seeking a clean, strictly modular ERP framework.
 
 
 
@@ -152,7 +115,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -170,7 +133,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -188,9 +151,19 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Mid-Market-Accounting-ERP&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Mid-Market-Accounting-ERP&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-Mid-Market-Accounting-ERP**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to add your favorite tools
+- 📢 **Sharing** it with your finance, ops, and engineering teams
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
 ---
-
-
 
 **Made for finance leaders, operations managers, and developers evaluating mid-market accounting and self-hosted ERP infrastructure.**  
 
