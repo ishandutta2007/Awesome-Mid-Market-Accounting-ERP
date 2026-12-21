@@ -28,7 +28,7 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 
 
-**Open-source emphasis**: This category has a **strong open-source presence**, led by **ERPNext** (41,662 GitHub stars)—the most complete all-round open-source ERP covering accounting, inventory, purchasing, manufacturing, projects, and CRM in one GPLv3 system . **Odoo Community** (54,478 stars) offers broader modular breadth with a larger partner ecosystem, though valuable features may require Enterprise or paid apps . **Akaunting** (10,126 stars) and **BigCapital** (3,643 stars) serve as focused accounting alternatives to QuickBooks and Xero . **Dolibarr** (7,699 stars) serves very small organizations with simplicity . The gap versus SaaS is **managed multi-entity consolidation depth and vendor-supported compliance**—Sage Intacct and NetSuite provide native revenue recognition and consolidation, while open-source ERPs shift hosting, security, and audit evidence responsibility to you .
+**Open-source emphasis**: This category has a **strong open-source presence**, led by **ERPNext** (41,662 GitHub_Stars)—the most complete all-round open-source ERP covering accounting, inventory, purchasing, manufacturing, projects, and CRM in one GPLv3 system . **Odoo Community** (54,478 stars) offers broader modular breadth with a larger partner ecosystem, though valuable features may require Enterprise or paid apps . **Akaunting** (10,126 stars) and **BigCapital** (3,643 stars) serve as focused accounting alternatives to QuickBooks and Xero . **Dolibarr** (7,699 stars) serves very small organizations with simplicity . The gap versus SaaS is **managed multi-entity consolidation depth and vendor-supported compliance**—Sage Intacct and NetSuite provide native revenue recognition and consolidation, while open-source ERPs shift hosting, security, and audit evidence responsibility to you .
 
 
 
@@ -69,34 +69,34 @@ The global **mid-market ERP & accounting software** sector is estimated at **$26
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Community](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   **Broad modular SMB suite**—LGPLv3 Community edition covering CRM, accounting, inventory, manufacturing, purchasing, POS, projects, HR, and ecommerce. **Pricing**: Community is free to self-host; Enterprise at **$24.90/user/month** (Standard, annual) or **$49/user/month** (Custom). **Critical licensing boundary**: verify every required feature exists in Community before committing, as Enterprise/paid apps may be required. **Best for**: teams wanting ecosystem breadth, familiar business apps, and partner availability.
 
-- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   **The strongest all-round open-source ERP**—GPLv3, covering accounting, inventory, purchasing, manufacturing, projects, CRM, assets, and HR in one data model. **Cost**: zero license cost when self-hosted; Frappe Cloud managed hosting from **~$25–$50/month** with no user limits or per-module fees. **Best for**: technical teams and cost-conscious SMBs willing to trade polish for control and zero license cost.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   **Online accounting software**—double-entry bookkeeping, invoicing, bills, expense tracking, bank reconciliation, and reporting. **Best for**: small businesses wanting a focused open-source accounting alternative to QuickBooks or Xero.
 
-- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   **Open-source invoicing & expense tracking**—built with Laravel & VueJS for freelancers and SMBs to manage invoices, estimates, payments, and expenses. **Best for**: teams needing a clean, self-hosted invoicing and billing hub.
 
-- **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   **Simple, lightweight ERP/CRM for very small organizations**—PHP-based, focused on simplicity for associations, startups, freelancers, and small businesses. **Best for**: organizations with basic needs where Odoo's structure feels like overkill.
 
-- **[BigCapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[BigCapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   **Independent financial accounting with intelligent reporting**—TypeScript, positioned as a self-hosted alternative to QuickBooks, Xero, and Wave with double-entry bookkeeping, invoicing, bills, banking, and inventory. **Best for**: developers wanting a modern TypeScript-based accounting foundation with API-first design.
 
-- **[metasfresh](https://github.com/metasfresh/metasfresh)** [![GitHub stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers)  
+- **[metasfresh](https://github.com/metasfresh/metasfresh)** [![GitHub_Stars](https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white)](https://github.com/metasfresh/metasfresh/stargazers)  
   **Open-source ERP for SMBs**—Java-based ERP focusing on manufacturing, logistics, purchasing, sales, and accounting with weekly releases. **Best for**: mid-market distribution and manufacturing teams wanting an active GPLv2 ERP.
 
-- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   **OSGi-based enterprise ERP, CRM & SCM**—evolved from Compiere/ADempiere with modular plugin architecture, multi-organization, and multi-currency support. **Best for**: Java/OSGi teams needing deep enterprise customization.
 
-- **[LedgerSMB](https://github.com/LedgerSMB/LedgerSMB)** [![GitHub stars](https://img.shields.io/github/stars/LedgerSMB/LedgerSMB?style=social&color=white)](https://github.com/LedgerSMB/LedgerSMB/stargazers)  
+- **[LedgerSMB](https://github.com/LedgerSMB/LedgerSMB)** [![GitHub_Stars](https://img.shields.io/github/stars/LedgerSMB/LedgerSMB?style=social&color=white)](https://github.com/LedgerSMB/LedgerSMB/stargazers)  
   **Double-entry accounting & ERP**—PostgreSQL-backed financial accounting, general ledger, AR/AP, and inventory with strong database-level integrity. **Best for**: organizations prioritizing strict SQL-level auditability and accounting controls.
 
-- **[Tryton](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   **Three-tier high-level general-purpose application platform**—Python/PostgreSQL modular ERP covering financial accounting, sales, purchasing, and inventory. **Best for**: Python teams seeking a clean, strictly modular ERP framework.
 
 
@@ -105,9 +105,9 @@ The global **mid-market ERP & accounting software** sector is estimated at **$26
 
 
 
-- **Frappe HR** — The HR and payroll module within the Frappe/ERPNext ecosystem (GPL-3.0, **8,129 GitHub stars**)—employee lifecycle, payroll with tax slabs, and accounting integration .
+- **Frappe HR** — The HR and payroll module within the Frappe/ERPNext ecosystem (GPL-3.0, **8,129 GitHub_Stars**)—employee lifecycle, payroll with tax slabs, and accounting integration .
 
-- **Horilla HRMS** — Open-source HR and CRM (LGPL-2.1, **1,203 GitHub stars**)—employees, recruitment, attendance, leave, payroll, performance, assets, and helpdesk .
+- **Horilla HRMS** — Open-source HR and CRM (LGPL-2.1, **1,203 GitHub_Stars**)—employees, recruitment, attendance, leave, payroll, performance, assets, and helpdesk .
 
 
 
